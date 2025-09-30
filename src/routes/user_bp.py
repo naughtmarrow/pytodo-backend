@@ -79,7 +79,7 @@ def _login_user_route():
 @login_required
 def _logout_user_route():
     logout_user()
-    return success_response(200, {"msg:", "Logged out succesfully"})
+    return success_response(200, {"msg": "Logged out succesfully"})
 
 
 @user_blueprint.route("/", methods=["POST"])
