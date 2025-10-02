@@ -131,7 +131,7 @@ def create_app():
 
     @app.route("/")
     def _hello_world():
-        return "Server up"
+        return jsonify({ "msg": "Server up" })
 
     logger.info(msg="Server Setup Complete...")
     return app
